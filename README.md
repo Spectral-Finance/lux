@@ -36,6 +36,7 @@ Lux is a powerful language-agnostic framework for building intelligent, adaptive
 - [Lenses](lux/guides/lenses.livemd) - External service integration
 
 ### Examples & Guides
+- [OpenRouter](lux/guides/openrouter.md) - Model routing, Lux tools, quotas and cost reporting
 - [Multi-Agent Collaboration](lux/guides/multi_agent_collaboration.livemd) - Build collaborative systems
 - [Trading System](lux/guides/trading_system.livemd) - Complete crypto trading example
 - [Running a Company](lux/guides/running_a_company.livemd) - Multi-agent content creation pipeline
