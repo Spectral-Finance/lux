@@ -24,3 +24,19 @@ node_modules/
 # Environment files
 *.envrc
 !*.envrc.example
+.env.*
+*.key
+*.pem
+*firebase-adminsdk*.json
+serviceAccountKey.json
+target/
+*.mp4
+*.mov
+venv/
+*.log
+dist/
+.next/
+playwright-report/
+test-results/
+*.sqlite3
+*.db
