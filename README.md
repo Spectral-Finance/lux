@@ -36,6 +36,7 @@ Lux is a powerful language-agnostic framework for building intelligent, adaptive
 - [Lenses](lux/guides/lenses.livemd) - External service integration
 
 ### Examples & Guides
+- [Twitter API v2](lux/guides/twitter.md) - OAuth, tweets, media uploads, profiles and user interactions
 - [Multi-Agent Collaboration](lux/guides/multi_agent_collaboration.livemd) - Build collaborative systems
 - [Trading System](lux/guides/trading_system.livemd) - Complete crypto trading example
 - [Running a Company](lux/guides/running_a_company.livemd) - Multi-agent content creation pipeline
