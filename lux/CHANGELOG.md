@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- LLM provider abstraction layer: `Lux.LLM.Provider` (model/capability/cost metadata),
+  `Lux.LLM.Registry` (provider registry with capability-based, cost-aware model
+  selection) and `Lux.LLM.Fallback` (chain execution with retryable/permanent error
+  classification, per-attempt telemetry and cost estimation)
+- `guides/llm_providers.md` guide covering selection, fallback and provider registration
+
 ## [0.4.0] - 2025-02-20
 
 ### Added
